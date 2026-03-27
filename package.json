@@ -58,7 +58,7 @@
     "@stoplight/spectral-parsers": "^1.0.5",
     "@stoplight/spectral-rulesets": "^1.22.0",
     "dotenv": "^16.3.1",
-    "fastify": "^4.25.2",
+    "fastify": "^5.7.3",
     "js-yaml": "^4.1.0",
     "lodash": "^4.17.21",
     "lru-cache": "^10.4.3",
